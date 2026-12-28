@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1020;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 480px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 35px;
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+    background: linear-gradient(
+        135deg,
+        #7767ff,
+        #20d6bb
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header h2 {
+    font-size: 21px;
+}
+
+header p {
+    color: #8995b5;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.hero {
+    padding: 28px 22px;
+    border-radius: 25px;
+    background: linear-gradient(
+        135deg,
+        #29396f,
+        #19203e
+    );
+    margin-bottom: 30px;
+}
+
+.badge {
+    color: #8cdeff;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: #83dfff;
+}
+
+.hero p {
+    color: #b7c1dd;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.ads-section h3 {
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.ad-button {
+    width: 100%;
+    padding: 17px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 15px;
+    background: #171f39;
+    border: 1px solid #303b5e;
+    color: white;
+    cursor: pointer;
+    text-align: left;
+}
+
+.ad-button:active {
+    transform: scale(.98);
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.monetag .icon {
+    background: #123e36;
+    color: #4be0a5;
+}
+
+.adsgram .icon {
+    background: #173765;
+    color: #78adff;
+}
+
+.details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.details strong {
+    font-size: 15px;
+}
+
+.details small {
+    color: #9ba8c9;
+    font-size: 11px;
+}
+
+.arrow {
+    font-size: 23px;
+    color: #aab6d5;
+}
+
+#status {
+    margin-top: 22px;
+    padding: 15px;
+    border-radius: 13px;
+    background: #171f39;
+    color: #aebbd9;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #66728f;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
