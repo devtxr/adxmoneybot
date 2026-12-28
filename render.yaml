@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: adxmoneybot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+
+      - key: WEBAPP_URL
+        sync: false
+
+      - key: MONETAG_SDK_URL
+        sync: false
+
+      - key: MONETAG_ZONE_ID
+        sync: false
+
+      - key: ADSGRAM_BLOCK_ID
+        sync: false
